@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"clutchtrainer","version":"${version}","name":"Ultimate Clutch Trainer",
+"description":"Single player clutch practice","license":"MIT","environment":"*",
+"entrypoints":{"main":["com.clutch.ClutchTrainerMod"],"client":["com.clutch.client.ClutchClient"]},
+"depends":{"fabricloader":">=0.20.1","minecraft":"1.21.11","java":">=21","fabric-api":"*"}}
